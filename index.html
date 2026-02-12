@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alet Viegas | Futurist & Tech Entrepreneur</title>
+  <meta name="description" content="Alet Viegas -- New York based futurist, tech entrepreneur, and builder at the intersection of innovation and human experience. Type 'help' to begin.">
+  <meta name="keywords" content="Alet Viegas, futurist, tech entrepreneur, New York, innovation, AI, music technology, MINY">
+  <meta property="og:title" content="Alet Viegas | Terminal">
+  <meta property="og:description" content="A terminal-native personal site. Navigate with commands. Think different.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Alet Viegas | Terminal">
+  <meta name="twitter:description" content="A terminal-native personal site. Navigate with commands. Think different.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aletviegas.com">
+
+  <!-- Preload fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Fira+Code:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Marked.js for markdown rendering -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+  <link rel="stylesheet" href="css/terminal.css">
+
+  <!-- Structured Data for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Alet Viegas",
+    "url": "https://aletviegas.com",
+    "jobTitle": "Futurist & Tech Entrepreneur",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "VE LAB / MINY"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Manhattan",
+      "addressRegion": "NY",
+      "addressCountry": "US"
+    },
+    "sameAs": [
+      "https://minyvinyl.com"
+    ]
+  }
+  </script>
+
+  <!-- Anti-bot: honeypot trap for scrapers -->
+  <style>.hp-trap { position: absolute; left: -9999px; opacity: 0; pointer-events: none; }</style>
+  <div class="hp-trap" aria-hidden="true">
+    <a href="/admin-panel">Admin</a>
+    <a href="/wp-login.php">Login</a>
+    <a href="/api/users">API</a>
+    <form><input name="email" type="email"><input type="submit"></form>
+  </div>
+</head>
+<body>
+  <!-- Boot screen -->
+  <div id="boot-screen">
+    <div id="boot-text"></div>
+  </div>
+
+  <!-- Main terminal -->
+  <div id="terminal-container" class="hidden">
+    <div id="terminal-header">
+      <div class="header-dots">
+        <span class="dot dot-red"></span>
+        <span class="dot dot-yellow"></span>
+        <span class="dot dot-green"></span>
+      </div>
+      <div class="header-title">Genesis 4:23</div>
+      <div class="header-controls">
+        <button id="btn-crt" title="Toggle CRT effect">CRT</button>
+        <button id="btn-theme" title="Cycle theme">THM</button>
+        <button id="btn-sound" title="Toggle sound">SND</button>
+      </div>
+    </div>
+    <div id="terminal-body">
+      <div id="output"></div>
+      <div id="input-line">
+        <span id="prompt">alet@nyc:~$&nbsp;</span>
+        <input type="text" id="cmd-input" autofocus autocomplete="off" spellcheck="false" aria-label="Terminal command input">
+        <span id="cursor" class="blink">_</span>
+      </div>
+    </div>
+    <!-- Mobile command bar -->
+    <div id="mobile-bar">
+      <button data-cmd="help">help</button>
+      <button data-cmd="about">about</button>
+      <button data-cmd="blog ls">blog</button>
+      <button data-cmd="projects">projects</button>
+      <button data-cmd="contact">contact</button>
+    </div>
+  </div>
+
+  <!-- Noscript fallback -->
+  <noscript>
+    <div style="background:#0a0a0a;color:#fbbf24;padding:2rem;font-family:monospace;">
+      <h1>Alet Viegas</h1>
+      <p>New York Based Futurist & Tech Entrepreneur</p>
+      <p>This terminal-style website requires JavaScript to function.</p>
+      <p>Contact: hello@minyvinyl.com | Manhattan, NYC</p>
+    </div>
+  </noscript>
+
+  <script src="js/filesystem.js"></script>
+  <script src="js/blog.js"></script>
+  <script src="js/ai-chat.js"></script>
+  <script src="js/terminal.js"></script>
+</body>
+</html>
